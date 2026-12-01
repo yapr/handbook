@@ -1,0 +1,7 @@
+# Public URLs and relative file links; no credentials or private-network requests.
+exclude_all_private = true
+timeout = 20
+max_retries = 2
+
+# Currently private; remove this exact exception after it becomes public.
+exclude = ['^https://github\.com/yapr/agent-workflows/?$']
